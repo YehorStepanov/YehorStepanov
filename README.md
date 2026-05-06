@@ -42,7 +42,7 @@ Background in teaching programming helped me improve communication skills and th
 ### 👶 Leleka
 **Tools technologies:** Next.js + React + Node.js + Zustand + React Query + TypeScript + React Query + REST API   
 **Project description:** A multifunctional web application built with Next.js and modern React tools. Implements structured client-side state management with Zustand, efficient data fetching/caching with React Query, and responsive UI architecture. Includes features such as user interaction flow, dynamic content rendering, and optimized performance.
-**Project Type:** Team. Role: Team Lead, Frontend Developer (responsible for the Header sections)
+<br>**Project Type:** Team. Role: Team Lead, Frontend Developer (responsible for the Header sections)
 
 👉 Live: https://04-team-final-project-frontend.vercel.app/  
 👉 Code: https://github.com/YehorStepanov/Leleka-frontend
@@ -52,7 +52,7 @@ Background in teaching programming helped me improve communication skills and th
 ### 🚚 TravelTrucks
 **Tools technologies:** Next.js + React + Node.js + Zustand + React Query + React  
 **Project description:** A travel logistics web application built with Next.js and React. Implements integration with backend REST APIs for dynamic data rendering, responsive UI components, and user interaction features including search and navigation. Focused on clean component architecture, state management, and asynchronous data handling for an intuitive user experience.
-**Project Type:** Individual. Role: Frontend Developer
+<br>**Project Type:** Individual. Role: Frontend Developer
 
 👉 Live: https://travel-trucks-frontend-seven.vercel.app/  
 👉 Code: https://github.com/YehorStepanov/TravelTrucks-frontend  
@@ -62,7 +62,7 @@ Background in teaching programming helped me improve communication skills and th
 ### 📝 NoteHub
 **Tools technologies:** Next.js + Node.js + Zustand + React Query  
 **Project description:** A note-taking web app with client-side state management using Zustand. Implements draft autosaving, note filtering by tags, pagination, and CRUD operations through the Next.js App Router
-**Project Type:** Individual. Role: Full-stack Developer
+<br>**Project Type:** Individual. Role: Full-stack Developer
 👉 Live: https://09-auth-mu-red.vercel.app/  
 👉 Code: https://github.com/YehorStepanov/09-auth  
 
@@ -71,7 +71,7 @@ Background in teaching programming helped me improve communication skills and th
 ### 🎬 Movie Hub
 **Tools technologies:** Next.js + Zustand + React Query  
 **Project description:** Full CRUD app with draft autosave, tag filtering and pagination.
-**Project Type:** Individual. Role: Full-stack Developer
+<br>**Project Type:** Individual. Role: Full-stack Developer
 
 👉 Live: https://04-react-query-ochre-nine.vercel.app/  
 👉 Code: https://github.com/YehorStepanov/04-react-query  
