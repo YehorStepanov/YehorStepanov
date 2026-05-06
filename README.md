@@ -62,7 +62,7 @@ Background in teaching programming helped me improve communication skills and th
 ### 📝 NoteHub
 **Tools technologies:** Next.js + Node.js + Zustand + React Query  
 **Project description:** A note-taking web app with client-side state management using Zustand. Implements draft autosaving, note filtering by tags, pagination, and CRUD operations through the Next.js App Router
-**Project Type:**
+**Project Type:** Individual. Role: Full-stack Developer
 👉 Live: https://09-auth-mu-red.vercel.app/  
 👉 Code: https://github.com/YehorStepanov/09-auth  
 
